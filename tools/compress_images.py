@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 ha0c9
+
 """把绘本插画压成适合手机加载的 webp。
 
 用法：

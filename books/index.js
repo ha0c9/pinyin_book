@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 ha0c9
+
 /* 书架清单：按分类上架。新故事加到对应分类的 books 数组即可。 */
 window.loadBooks([
   {

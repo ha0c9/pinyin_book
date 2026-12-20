@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 ha0c9
+
 /* 阅读器：渲染页面、点字出拼音 / 点词出中文与读音、翻页 */
 (function () {
   var currentBook = null;
