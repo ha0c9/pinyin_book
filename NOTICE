@@ -1,0 +1,11 @@
+Third-party material in this repository
+=====================================
+
+The MITNC-1.0 license in LICENSE covers the original application code
+(index.html, css/, js/, tools/, books/index.js) and the original or
+retold stories written for this site.
+
+It does not relicense 《孤独的小螃蟹》. The story text in
+books/gu-du-de-xiao-pang-xie/ follows the published work by 冰波 and
+remains under that work's own copyright. Do not treat that story text
+as MITNC-1.0 material.

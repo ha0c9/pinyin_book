@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 ha0c9
+
 """
 为范本故事生成扁平风格的 SVG 场景插画（占位配图，可日后用 AI 文生图同名替换）。
 

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 ha0c9
+
 """
 根据英文故事 story.json 生成 book.js（逐词中文释义）。
 

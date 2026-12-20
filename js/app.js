@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 ha0c9
+
 /* 书架与路由：按分类加载 book.js，封面只在当前分类渲染。
    可分享链接：#/分类id 打开某一类；#/分类id/故事id 打开某一本。 */
 (function () {

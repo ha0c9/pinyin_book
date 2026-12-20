@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 ha0c9
+
 /* 设置：读取/保存 localStorage，并驱动设置面板 UI */
 (function () {
   var STORAGE_KEY = "pinyinBook.settings";

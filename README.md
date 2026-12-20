@@ -107,3 +107,7 @@ tools/prompt-template.md      AI 内容生成提示词模板
 
 > 技术说明：数据文件采用 `.js` 而非 `.json`，是因为浏览器在 `file://` 协议下
 > 禁止 `fetch` 读取本地文件；用 `<script>` 标签加载数据才能做到"双击即用"。
+
+## 许可证
+
+本仓库的程序代码以 [MITNC-1.0](LICENSE) 许可，SPDX 标识为 `LicenseRef-MITNC-1.0`。《孤独的小螃蟹》正文沿用冰波原作，不在这份许可证的授权范围内，见 [NOTICE](NOTICE)。
